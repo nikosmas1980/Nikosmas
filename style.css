@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column; /* Βάζει τον τίτλο πάνω και το container από κάτω */
+    justify-content: center; 
+    align-items: center;     
+    min-height: 100vh;
+    background-color: #0fffff;
+    font-family: sans-serif;
+}
+
+/* Στυλ για τον τίτλο που μπήκε πάνω */
+.top-title {
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+.main-container {
+    display: grid;
+    /* Για να φαίνεται καλά και στο κινητό, βάλε 1fr αν θες να είναι το ένα κάτω από το άλλο 
+       ή κράτα το 70% 1fr για πλάγια εμφάνιση σε μεγάλες οθόνες */
+    grid-template-columns: 70% 1fr; 
+    gap: 15px; /* Πρόσθεσα λίγο κενό για να μην κολλάει η εικόνα στο κείμενο */
+    background: white;
+    padding: 15px;
+    border-radius: 20px;
+    width: 95%;
+    max-width: 800px;
+}
+
+.grid-image {
+    width: 100%;
+    height: auto; /* auto για να διατηρεί τις αναλογίες της */
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.text-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center; /* Κεντράρει το κείμενο μέσα στο δικό του πλαίσιο */
+}
